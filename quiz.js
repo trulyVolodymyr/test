@@ -8,7 +8,7 @@ const RECIPIENT_EMAIL     = 'vvvychikov@gmail.com';
 const answers   = new Array(QUESTIONS.length).fill(null);
 const LETTERS   = ['А', 'Б', 'В'];
 let submitted   = false;
-
+console.log(1)
 // ── Build UI ───────────────────────────────────────────────────────────────
 function buildQuiz() {
   const container = document.getElementById('questions-container');

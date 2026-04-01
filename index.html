@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тест — Методологія наукових досліджень</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-label">Тестове завдання</div>
+        <h1 class="header-title">Методологія наукових досліджень</h1>
+        <p class="header-meta">35 питань · 7 тем · 60 хвилин</p>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Student Info -->
+      <section class="card student-card" id="student-section">
+        <h2 class="section-title">Дані студента</h2>
+        <div class="student-grid">
+          <div class="field-group">
+            <label class="field-label" for="f-name">ПІБ студента</label>
+            <input class="field-input" id="f-name" type="text" placeholder="Іваненко Іван Іванович" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="f-spec">Спеціальність / програма</label>
+            <input class="field-input" id="f-spec" type="text" placeholder="Правознавство" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="f-group">Курс / навчальна група</label>
+            <input class="field-input" id="f-group" type="text" placeholder="3 курс, група ПР-31" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="f-date">Дата виконання</label>
+            <input class="field-input" id="f-date" type="date" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Progress -->
+      <div class="progress-wrap">
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="prog-fill"></div>
+        </div>
+        <div class="progress-meta">
+          <span id="prog-text">0 з 35 відповідей</span>
+          <span id="prog-pct">0%</span>
+        </div>
+      </div>
+
+      <!-- Questions -->
+      <div id="questions-container"></div>
+
+      <!-- Submit -->
+      <div class="submit-row" id="submit-row">
+        <button class="btn-submit" id="submit-btn" onclick="submitTest()">
+          Завершити тест
+        </button>
+        <p class="submit-hint" id="submit-hint">Дайте відповідь на всі питання</p>
+      </div>
+
+      <!-- Results -->
+      <section class="results-panel" id="results-panel">
+        <div class="results-header">
+          <div class="results-score" id="res-score">—</div>
+          <div class="results-grade" id="res-grade">—</div>
+        </div>
+        <div class="results-stats">
+          <div class="stat-card">
+            <div class="stat-val" id="stat-correct">—</div>
+            <div class="stat-lbl">правильних</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val" id="stat-wrong">—</div>
+            <div class="stat-lbl">неправильних</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val" id="stat-skip">—</div>
+            <div class="stat-lbl">без відповіді</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val" id="stat-pct">—</div>
+            <div class="stat-lbl">відсоток</div>
+          </div>
+        </div>
+        <button class="btn-reset" onclick="resetTest()">Пройти знову</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      Навчальна дисципліна: Методологія наукових досліджень
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="data.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
